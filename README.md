@@ -9,6 +9,7 @@ This is a simple **rule-based chatbot** implemented in Python using basic `if-el
 - Uses `if-else` logic for rule-based responses
 - Runs in a loop until the user types `'exit'`
 
+OUTPUT:
 
 ChatBot: Hello! I'm a simple chatbot. Type 'exit' to end the chat.
 
